@@ -1,0 +1,110 @@
+2026-02-10 03:03:12,285 - GmailWatcher - INFO - Initialized Gmail Watcher - Vault: C:\Users\LATITUDE\Documents\Obsidian Vault\AI_Employee_Vault
+2026-02-10 03:03:12,287 - GmailWatcher - INFO - ============================================================
+2026-02-10 03:03:12,287 - GmailWatcher - INFO - Gmail Watcher Started
+2026-02-10 03:03:12,288 - GmailWatcher - INFO - Checking every 300 seconds
+2026-02-10 03:03:12,288 - GmailWatcher - INFO - Vault: C:\Users\LATITUDE\Documents\Obsidian Vault\AI_Employee_Vault
+2026-02-10 03:03:12,302 - GmailWatcher - INFO - ============================================================
+2026-02-10 03:03:12,328 - GmailWatcher - INFO - Starting OAuth flow - browser will open...
+2026-02-10 03:07:54,993 - google_auth_oauthlib.flow - INFO - "GET /?state=gK0pHLyMUUYe6LCygHjn0pW9S8DEop&code=4/0ASc3gC2bi7KfGj3NHZ0dvYJynZHAfEmJKFvi3XVpYvLxwH486C2NrqIu21WECy_OhP7NGA&scope=https://www.googleapis.com/auth/gmail.readonly HTTP/1.1" 200 65
+2026-02-10 03:07:55,615 - GmailWatcher - INFO - Authentication successful!
+2026-02-10 03:07:55,631 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-10 03:07:55,637 - GmailWatcher - INFO - Gmail service initialized
+2026-02-10 03:07:55,644 - GmailWatcher - INFO - 
+--- Check #1 at 03:07:55 ---
+2026-02-10 03:07:56,807 - GmailWatcher - INFO - Found 12 new unread emails
+2026-02-10 03:07:56,807 - GmailWatcher - INFO - Processing 12 new emails...
+2026-02-10 03:07:57,236 - GmailWatcher - INFO - Created task file: EMAIL_19c444ae9e1f_Get quickstart guides for popular Azure services.md (Priority: MEDIUM)
+2026-02-10 03:07:57,942 - GmailWatcher - INFO - Created task file: EMAIL_19c43dcebdbb_Subscription Cancellation Confirmation.md (Priority: MEDIUM)
+2026-02-10 03:07:58,291 - GmailWatcher - INFO - Created task file: EMAIL_19c43dce3cf6_4999 payment to Commodities-APIcom was unsucces.md (Priority: HIGH)
+2026-02-10 03:07:58,662 - GmailWatcher - INFO - Created task file: EMAIL_19c435e24dbe_Tahasaif3TaskFlow-Apps Run failed Azure Static.md (Priority: MEDIUM)
+2026-02-10 03:07:59,038 - GmailWatcher - INFO - Created task file: EMAIL_19c43567c772_Tahasaif3TaskFlow-Apps Run failed Azure Static.md (Priority: MEDIUM)
+2026-02-10 03:07:59,439 - GmailWatcher - INFO - Created task file: EMAIL_19c43544c653_Tahasaif3TaskFlow-Apps Run cancelled Azure Sta.md (Priority: MEDIUM)
+2026-02-10 03:07:59,791 - GmailWatcher - INFO - Created task file: EMAIL_19c431ad59ff_Taha has sent you app-debugapk via TransferNow.md (Priority: MEDIUM)
+2026-02-10 03:08:00,149 - GmailWatcher - INFO - Created task file: EMAIL_19c42dd17198_Taha has sent you app-debugapk via TransferNow.md (Priority: MEDIUM)
+2026-02-10 03:08:00,592 - GmailWatcher - INFO - Created task file: EMAIL_19c42a1df145_ Super Bowl ads spark AI war.md (Priority: MEDIUM)
+2026-02-10 03:08:00,988 - GmailWatcher - INFO - Created task file: EMAIL_19c41cb9a3ca_Tahasaif3AI-POWERED-FULL-STACK-TASK-MANAGEMENT-A.md (Priority: MEDIUM)
+2026-02-10 03:08:01,705 - GmailWatcher - INFO - Created task file: EMAIL_19c41cb5c459_Tahasaif3AI-POWERED-FULL-STACK-TASK-MANAGEMENT-A.md (Priority: MEDIUM)
+2026-02-10 03:08:02,060 - GmailWatcher - INFO - Created task file: EMAIL_19c41a030729_Tahasaif3TASKFLOW-APP Run failed Azure Static.md (Priority: MEDIUM)
+2026-02-10 03:08:02,115 - GmailWatcher - INFO - Sleeping for 300 seconds...
+2026-02-10 03:38:23,188 - GmailWatcher - INFO - Initialized Gmail Watcher - Vault: C:\Users\LATITUDE\Documents\Obsidian Vault\AI_Employee_Vault
+2026-02-10 03:38:23,194 - GmailWatcher - INFO - ============================================================
+2026-02-10 03:38:23,195 - GmailWatcher - INFO - Gmail Watcher Started
+2026-02-10 03:38:23,195 - GmailWatcher - INFO - Checking every 300 seconds
+2026-02-10 03:38:23,196 - GmailWatcher - INFO - Vault: C:\Users\LATITUDE\Documents\Obsidian Vault\AI_Employee_Vault
+2026-02-10 03:38:23,196 - GmailWatcher - INFO - ============================================================
+2026-02-10 03:38:23,228 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-10 03:38:23,248 - GmailWatcher - INFO - Gmail service initialized
+2026-02-10 03:38:23,248 - GmailWatcher - INFO - 
+--- Check #1 at 03:38:23 ---
+2026-02-10 03:38:24,480 - GmailWatcher - INFO - Found 1 new unread emails
+2026-02-10 03:38:24,482 - GmailWatcher - INFO - Processing 1 new emails...
+2026-02-10 03:38:25,243 - GmailWatcher - INFO - Created task file: EMAIL_19c44828be92_Get quick tips to make the most of your Azure free.md (Priority: MEDIUM)
+2026-02-10 03:38:25,338 - GmailWatcher - INFO - Sleeping for 300 seconds...
+2026-02-10 03:43:25,346 - GmailWatcher - INFO - 
+--- Check #2 at 03:43:25 ---
+2026-02-10 03:43:26,111 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-10 03:43:26,113 - GmailWatcher - INFO - No new emails
+2026-02-10 03:43:26,114 - GmailWatcher - INFO - Sleeping for 300 seconds...
+2026-02-10 13:15:47,894 - GmailWatcher - INFO - 
+--- Check #3 at 13:15:47 ---
+2026-02-10 13:15:49,575 - GmailWatcher - ERROR - Unexpected error: EOF occurred in violation of protocol (_ssl.c:2436)
+Traceback (most recent call last):
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\gmail_watcher.py", line 319, in run
+    new_messages = self.check_for_new_emails()
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\gmail_watcher.py", line 110, in check_for_new_emails
+    ).execute()
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\googleapiclient\_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\googleapiclient\http.py", line 923, in execute
+    resp, content = _retry_request(
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\googleapiclient\http.py", line 222, in _retry_request
+    raise exception
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\googleapiclient\http.py", line 191, in _retry_request
+    resp, content = http.request(uri, method, *args, **kwargs)
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\google_auth_httplib2.py", line 216, in request
+    response, content = self.http.request(
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\httplib2\__init__.py", line 1727, in request
+    (response, content) = self._request(
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\httplib2\__init__.py", line 1447, in _request
+    (response, content) = self._conn_request(conn, request_uri, method, body, headers)
+  File "C:\Users\LATITUDE\Documents\AI_Employee_Code\ai-employee\.venv\lib\site-packages\httplib2\__init__.py", line 1370, in _conn_request
+    conn.request(method, request_uri, body, headers)
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\http\client.py", line 1283, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\http\client.py", line 1329, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\http\client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\http\client.py", line 1038, in _send_output
+    self.send(msg)
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\http\client.py", line 999, in send
+    self.sock.sendall(data)
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\ssl.py", line 1270, in sendall
+    v = self.send(byte_view[count:])
+  File "C:\Users\LATITUDE\AppData\Roaming\uv\python\cpython-3.10.19-windows-x86_64-none\lib\ssl.py", line 1239, in send
+    return self._sslobj.write(data)
+ssl.SSLEOFError: EOF occurred in violation of protocol (_ssl.c:2436)
+2026-02-10 13:15:49,681 - GmailWatcher - INFO - Waiting 60 seconds before retry...
+2026-02-10 13:16:49,686 - GmailWatcher - INFO - 
+--- Check #4 at 13:16:49 ---
+2026-02-10 13:16:51,383 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-10 13:16:51,385 - GmailWatcher - INFO - No new emails
+2026-02-10 13:16:51,387 - GmailWatcher - INFO - Sleeping for 300 seconds...
+2026-02-10 13:18:39,138 - GmailWatcher - INFO - Initialized Gmail Watcher - Vault: C:\Users\LATITUDE\Documents\Obsidian Vault\AI_Employee_Vault
+2026-02-10 13:18:39,138 - GmailWatcher - INFO - ============================================================
+2026-02-10 13:18:39,139 - GmailWatcher - INFO - Gmail Watcher Started
+2026-02-10 13:18:39,139 - GmailWatcher - INFO - Checking every 300 seconds
+2026-02-10 13:18:39,139 - GmailWatcher - INFO - Vault: C:\Users\LATITUDE\Documents\Obsidian Vault\AI_Employee_Vault
+2026-02-10 13:18:39,139 - GmailWatcher - INFO - ============================================================
+2026-02-10 13:18:39,141 - GmailWatcher - INFO - Refreshing expired token...
+2026-02-10 13:18:39,764 - GmailWatcher - INFO - Authentication successful!
+2026-02-10 13:18:39,768 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-10 13:18:39,770 - GmailWatcher - INFO - Gmail service initialized
+2026-02-10 13:18:39,770 - GmailWatcher - INFO - 
+--- Check #1 at 13:18:39 ---
+2026-02-10 13:18:40,516 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-10 13:18:40,517 - GmailWatcher - INFO - No new emails
+2026-02-10 13:18:40,518 - GmailWatcher - INFO - Sleeping for 300 seconds...
+2026-02-10 13:19:25,386 - GmailWatcher - INFO - 
+
+Shutting down gracefully...
